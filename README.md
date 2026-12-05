@@ -17,9 +17,13 @@ Bring a little winter to your Windows desktop. Snow falls between your open wind
 
 ## Download
 
-[Windows releases](https://github.com/TURBOVIP/desktop-snow/releases)
+**[Download Desktop Snow v1.1.0](https://github.com/TURBOVIP/desktop-snow/releases/tag/v1.1.0)**
 
-Version 1.1.0 is a preview build. Installer and portable download assets are pending upload.
+- [Windows x64 installer](https://github.com/TURBOVIP/desktop-snow/releases/download/v1.1.0/DesktopSnow_v1.1_Setup.exe)
+- [Portable edition (ZIP)](https://github.com/TURBOVIP/desktop-snow/releases/download/v1.1.0/DesktopSnow_v1.1_Portable_x64.zip)
+- [SHA-256 checksums](SHA256SUMS.txt)
+
+Version 1.1.0 is a preview build. See the [release page](https://github.com/TURBOVIP/desktop-snow/releases) for available assets.
 
 ## Getting started
 
