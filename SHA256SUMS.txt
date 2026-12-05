@@ -1,0 +1,2 @@
+6410d13f2954bdef990d2c79d3a4363c4d49cd11ac74679b148e44763f68c9e9  DesktopSnow_v1.1_Setup.exe
+6e55c394300ba9826e0e3ab3bea4006e2c0945277af89a26fadde070b5868e9f  DesktopSnow_v1.1_Portable_x64.zip
