@@ -42,3 +42,7 @@ Windows 10 or 11, x64. The current build uses CPU rendering on the primary displ
 ## Feedback
 
 Report issues through [GitHub Issues](https://github.com/TURBOVIP/desktop-snow/issues), including your Windows version, display resolution and steps to reproduce the issue.
+
+## License
+
+Desktop Snow is licensed under the [MIT License](LICENSE). Third-party components, if any, remain subject to their respective licenses.
