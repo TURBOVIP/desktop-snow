@@ -1,0 +1,3 @@
+c64f69566d200badcd17f6b54ddf4c8006fba59031c35d86ca65af0fa41a78b9  DesktopSnow_v2.4.2_Setup.exe
+bb42c3b2899a642b6f4d0508fa80ac22c6822231868308fc18faa4adb989152a  DesktopSnow_v2.4.2_Portable_x64.zip
+2dcece1771308a4b63aacc8d7b6d90925821ddc6f4e83ebbbc5cad6c4bdfd248  DesktopSnow_v2.4.2_Source.zip
